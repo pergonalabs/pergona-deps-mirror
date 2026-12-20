@@ -77,3 +77,4 @@ https://registry.npmjs.org/@midnightntwrk/wallet-sdk-unshielded-wallet/-/wallet-
 https://registry.npmjs.org/@midnightntwrk/wallet-sdk-utilities/-/wallet-sdk-utilities-1.3.0.tgz @midnightntwrk/wallet-sdk-utilities 1.3.0 sha512-Ac5gcaeB0xjljpLV62C3m5eCjnQQmMGh2olfBP6DG5HqNlykaPMYwnQiCd2emJs0tnhY+J8G7/Nl8NErubCKTQ==
 https://registry.npmjs.org/@midnightntwrk/wallet-sdk/-/wallet-sdk-2.0.0.tgz @midnightntwrk/wallet-sdk 2.0.0 sha512-tk57uXdCHpI6i2w+Yz09EbieoXRSYEwxx9/qB+7WpqrsBnd+c4rZ03IRLOiIS+p6S0ac2R0uX58mwe3m8SXhlQ==
 https://registry.npmjs.org/@midnightntwrk/zkir-v2/-/zkir-v2-2.2.0.tgz @midnightntwrk/zkir-v2 2.2.0 sha512-bF96JgzZtzf3HLLEeoHwuCjofNUZThAEnQTVZRLJKNHui9dyENwpjUup7/xryZCBR+z1EETYA4G/lSO6eFWEcg==
+https://registry.npmjs.org/@shieldedtech/moth-wallet/-/moth-wallet-0.15.0-next.20261104215904-5ce169b.tgz @shieldedtech/moth-wallet 0.15.0-next.20261104215904-5ce169b sha512-FWVQUrt7cowCEZTqurCecEh9zsw90c9ef9PAj7aBDhEB4WgywpNNLyDs2ajVAWNt9B1izRfPuc/9wAdgP3pDag==
